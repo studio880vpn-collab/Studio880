@@ -1,0 +1,1 @@
+"use strict";(self.legacyJsonp=self.legacyJsonp||[]).push([[48967],{156832(n,_,o){var t=o(345311).A;"u">typeof window&&(window.__PWS_LOADED_HANDLERS__=window.__PWS_LOADED_HANDLERS__||[]).push(["www/about/trademark",function(){return t}])}},function(n){n.O(0,[16593,19940,26164,33275,44725,47102,47523,53877,56134,78180,91796,9627],function(){return n(n.s=156832)}),n.O()}]);

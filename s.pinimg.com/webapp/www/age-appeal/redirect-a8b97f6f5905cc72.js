@@ -1,0 +1,1 @@
+"use strict";(self.legacyJsonp=self.legacyJsonp||[]).push([[51568],{247313(n,e,_){var o=_(642861).A;"u">typeof window&&(window.__PWS_LOADED_HANDLERS__=window.__PWS_LOADED_HANDLERS__||[]).push(["www/age-appeal/redirect",function(){return o}])}},function(n){n.O(0,[19940,33275,53877,6094,78180,91796,9627],function(){return n(n.s=247313)}),n.O()}]);

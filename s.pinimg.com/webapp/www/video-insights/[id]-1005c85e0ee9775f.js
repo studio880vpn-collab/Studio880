@@ -1,0 +1,1 @@
+"use strict";(self.legacyJsonp=self.legacyJsonp||[]).push([[71365],{536239(i,n,s){var _=(0,s(854177).A)("/video-insights/:id");"u">typeof window&&(window.__PWS_LOADED_HANDLERS__=window.__PWS_LOADED_HANDLERS__||[]).push(["www/video-insights/[id]",function(){return _}])}},function(i){i.O(0,[19940,91796,921],function(){return i(i.s=536239)}),i.O()}]);
