@@ -1,0 +1,7 @@
+# Netscape HTTP Cookie File
+# Written by HTTrack Website Copier
+www.pinterest.com	FALSE	/	TRUE	1828498773	csrftoken	3b7dd249d65cccfad35bc44ea749ac2f
+#HttpOnly_.pinterest.com	TRUE	/	TRUE	1828066773	_pinterest_sess	TWc9PSZHamVLOGx5RjVHSGRsQkxyNERTSW8yZitzYndzSXNzbGs2eTFkbTRoTFlDRSt2SGN0bmRXSk4vLzBqazhVOEI3R2hXWFFqWEp0ZzFwbFJJVmNHU1kyeG9xTGhpdWRoY1FDa0ZSVWdNR3ZvQT0mMm9lWlV6NnMwSWk3NGZGaVlTdVFjV0twWFZRPQ==
+#HttpOnly_.pinterest.com	TRUE	/	TRUE	1828066773	_auth	0
+#HttpOnly_www.pinterest.com	FALSE	/	FALSE	1797049173	_routing_id	"10a67dbf-c190-4d95-ad6e-b292073c22ff"
+#HttpOnly_.pinterest.com	TRUE	/	TRUE	1797135573	tst	AQzFMxrawNDl6XIABRJ567ml6CBlLjN6QtEhchBA99mLxL7GZZgiDFL5l_FsTrCi4ANDU-3Hom6-ambFnSLFaXdZF_RbRvGuhPpCej9y465S28Gsrg_FlPzm4jzmnkGxW9OZNpDZhKKleyd_2BO_plY
